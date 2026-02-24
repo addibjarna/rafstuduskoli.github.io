@@ -1,0 +1,67 @@
+code
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafsuðuskólinn</title>
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    color:#222;
+}
+header {
+    background:#111;
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+section {
+    padding:60px 20px;
+    max-width:900px;
+    margin:auto;
+}
+.btn {
+    display:inline-block;
+    padding:15px 25px;
+    background:#e63946;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:20px;
+}
+footer {
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Rafsuðuskólinn</h1>
+    <p>Frá byrjanda til sjálfbjarga</p>
+    <a href="#skraning" class="btn">Skrá mig á námskeið</a>
+</header>
+
+<section>
+    <h2>Um námskeiðið</h2>
+    <p>16 klukkustunda verklegt námskeið þar sem þú kynnist MIG/MAG, TIG og rafsuðu.
+    Markmiðið er að gera þig sjálfbjarga í grunnsuðu.</p>
+</section>
+
+<section id="skraning">
+    <h2>Skráning</h2>
+    <p>Sendu tölvupóst á: <b>rafstuduskoli@email.is</b></p>
+</section>
+
+<footer>
+    © 2026 Rafsuðuskólinn
+</footer>
+
+</body>
+</html>
